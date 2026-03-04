@@ -1,0 +1,12 @@
+..........
+Venta número: 1
+Euros: 1.0
+Instante de compra:04/03/2026
+..........
+Venta número: 2
+Euros: 1.0
+Instante de compra:04/03/2026
+..........
+Venta número: 3
+Euros: 1.0
+Instante de compra:04/03/2026
